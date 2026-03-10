@@ -137,7 +137,7 @@ exercises:
 
   - id: rest_7
     name: Rest
-    duration: 5
+    duration: 7
     type: REST
     instructions: Take a short break
     imageResId: wide_leg_bend
