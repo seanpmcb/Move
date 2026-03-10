@@ -147,3 +147,21 @@ groups:
         name: Medium Post-Ride Deep Stretch
         description: A 12-15 minute static routine focused on releasing deep hip, gluteal, and back tension common after cycling
         file: core/post_workout/medium_post_ride.yaml
+
+  - id: rehab_group
+    name: Rehab
+    workouts:
+      - id: hamstring_tendonitis_phase_1
+        name: "Hamstring Rehab: Phase 1 - Isometrics"
+        description: "Isometric and light strengthening for hamstring tendonitis. Progress to Phase 2 when pain is consistently 3/10 or less during exercises and no next-day flare-ups."
+        file: rehab/hamstring_phase_1.yaml
+
+      - id: hamstring_tendonitis_phase_2
+        name: "Hamstring Rehab: Phase 2 - Eccentric"
+        description: "Eccentric loading and progressive strengthening. Progress to Phase 3 when pain-free during all exercises and comfortable walking briskly and using stairs."
+        file: rehab/hamstring_phase_2.yaml
+
+      - id: hamstring_tendonitis_phase_3
+        name: "Hamstring Rehab: Phase 3 - Return"
+        description: "Sport-specific preparation for return to running, cycling, swimming, and strength training."
+        file: rehab/hamstring_phase_3.yaml
