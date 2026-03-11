@@ -1,0 +1,632 @@
+id: hamstring_tendonitis_phase_2
+name: "Hamstring Rehab: Phase 2 - Eccentric"
+description: "Eccentric loading and progressive strengthening. Progress to Phase 3 when pain-free during all exercises and comfortable walking briskly and using stairs."
+exercises:
+  - id: fr_calves_l
+    name: Foam Roll Calves
+    duration: 60
+    type: WORK
+    instructions: Roll left calf slowly from ankle to below the knee, pausing on tender spots
+    imageResId: null
+
+  - id: switch_1
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right calf
+    imageResId: null
+
+  - id: fr_calves_r
+    name: Foam Roll Calves
+    duration: 60
+    type: WORK
+    instructions: Roll right calf slowly from ankle to below the knee, pausing on tender spots
+    imageResId: null
+
+  - id: rest_1
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Transition to next area
+    imageResId: null
+
+  - id: fr_quads_l
+    name: Foam Roll Quads
+    duration: 60
+    type: WORK
+    instructions: Roll left quad from above the knee to the hip, pausing on tender spots
+    imageResId: null
+
+  - id: switch_2
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right quad
+    imageResId: null
+
+  - id: fr_quads_r
+    name: Foam Roll Quads
+    duration: 60
+    type: WORK
+    instructions: Roll right quad from above the knee to the hip, pausing on tender spots
+    imageResId: null
+
+  - id: rest_2
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Transition to next area
+    imageResId: null
+
+  - id: fr_it_band_l
+    name: Foam Roll IT Band
+    duration: 60
+    type: WORK
+    instructions: Lie on left side, roll from above the knee to the hip along the outer thigh
+    imageResId: null
+
+  - id: switch_3
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: fr_it_band_r
+    name: Foam Roll IT Band
+    duration: 60
+    type: WORK
+    instructions: Lie on right side, roll from above the knee to the hip along the outer thigh
+    imageResId: null
+
+  - id: rest_3
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Transition to next area
+    imageResId: null
+
+  - id: fr_glutes_l
+    name: Foam Roll Glutes
+    duration: 60
+    type: WORK
+    instructions: Sit on roller, cross left ankle over right knee, lean into left glute and roll
+    imageResId: null
+
+  - id: switch_4
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: fr_glutes_r
+    name: Foam Roll Glutes
+    duration: 60
+    type: WORK
+    instructions: Sit on roller, cross right ankle over left knee, lean into right glute and roll
+    imageResId: null
+
+  - id: rest_4
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Transition to next area
+    imageResId: null
+
+  - id: fr_adductors_l
+    name: Foam Roll Adductors
+    duration: 60
+    type: WORK
+    instructions: Lie face down, place roller along left inner thigh, roll from knee to groin
+    imageResId: null
+
+  - id: switch_5
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: fr_adductors_r
+    name: Foam Roll Adductors
+    duration: 60
+    type: WORK
+    instructions: Lie face down, place roller along right inner thigh, roll from knee to groin
+    imageResId: null
+
+  - id: rest_5
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Transition to next area
+    imageResId: null
+
+  - id: fr_hamstring_l
+    name: Foam Roll Hamstring
+    duration: 60
+    type: WORK
+    instructions: Roll left hamstring at mid-thigh only. Avoid rolling near the back of the knee.
+    imageResId: null
+
+  - id: switch_6
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: fr_hamstring_r
+    name: Foam Roll Hamstring
+    duration: 60
+    type: WORK
+    instructions: Roll right hamstring at mid-thigh only. Avoid rolling near the back of the knee.
+    imageResId: null
+
+  - id: rest_6
+    name: Rest
+    duration: 10
+    type: REST
+    instructions: Prepare for warm-up stretches
+    imageResId: null
+
+  - id: cat_cow
+    name: Cat-Cow
+    duration: 45
+    type: WORK
+    instructions: On hands and knees, alternate between arching and rounding the spine
+    imageResId: null
+
+  - id: rest_7
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Take a short break
+    imageResId: null
+
+  - id: nerve_glide_warmup_l
+    name: Sciatic Nerve Glide
+    duration: 30
+    type: WORK
+    instructions: Seated, slowly extend left knee while pulling toes toward you. Stop before pain, return to start. Repeat gently.
+    imageResId: null
+
+  - id: switch_7
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: nerve_glide_warmup_r
+    name: Sciatic Nerve Glide
+    duration: 30
+    type: WORK
+    instructions: Seated, slowly extend right knee while pulling toes toward you. Stop before pain, return to start. Repeat gently.
+    imageResId: null
+
+  - id: rest_8
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Take a short break
+    imageResId: null
+
+  - id: calf_stretch_warmup_l
+    name: Calf Stretch
+    duration: 30
+    type: WORK
+    instructions: Push against wall with left leg straight behind you, heel down. Hold with straight knee, then slightly bend for soleus.
+    imageResId: null
+
+  - id: switch_8
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: calf_stretch_warmup_r
+    name: Calf Stretch
+    duration: 30
+    type: WORK
+    instructions: Push against wall with right leg straight behind you, heel down. Hold with straight knee, then slightly bend for soleus.
+    imageResId: null
+
+  - id: rest_9
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Take a short break
+    imageResId: null
+
+  - id: prone_quad_stretch_l
+    name: Prone Quad Stretch
+    duration: 30
+    type: WORK
+    instructions: Lie face down, bend left knee, reach back and gently pull foot toward glute
+    imageResId: null
+
+  - id: switch_9
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: prone_quad_stretch_r
+    name: Prone Quad Stretch
+    duration: 30
+    type: WORK
+    instructions: Lie face down, bend right knee, reach back and gently pull foot toward glute
+    imageResId: null
+
+  - id: rest_10
+    name: Rest
+    duration: 10
+    type: REST
+    instructions: Prepare for main exercises
+    imageResId: null
+
+  - id: nordic_curl_set1
+    name: Nordic Hamstring Curl
+    type: WORK
+    measurementType: REPS
+    repetitions: 6
+    instructions: "Set 1/3: Kneel with feet anchored, slowly lower chest toward floor using hamstrings to resist. Use hands to push back up. Eccentric only."
+    imageResId: null
+
+  - id: rest_nc_1
+    name: Rest
+    duration: 60
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: nordic_curl_set2
+    name: Nordic Hamstring Curl
+    type: WORK
+    measurementType: REPS
+    repetitions: 6
+    instructions: "Set 2/3: Slowly lower chest toward floor, control the descent. Use hands to push back up."
+    imageResId: null
+
+  - id: rest_nc_2
+    name: Rest
+    duration: 60
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: nordic_curl_set3
+    name: Nordic Hamstring Curl
+    type: WORK
+    measurementType: REPS
+    repetitions: 6
+    instructions: "Set 3/3: Slowly lower chest toward floor, control the descent. Use hands to push back up."
+    imageResId: null
+
+  - id: sl_rdl_set1
+    name: Single-Leg Romanian Deadlift
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 1/3: 10 reps each side. Stand on one leg, hinge at hips, extend free leg behind you. Use bodyweight or light dumbbell."
+    imageResId: null
+
+  - id: rest_rdl_1
+    name: Rest
+    duration: 45
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: sl_rdl_set2
+    name: Single-Leg Romanian Deadlift
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 2/3: 10 reps each side. Hinge at hips with control, keep back flat."
+    imageResId: null
+
+  - id: rest_rdl_2
+    name: Rest
+    duration: 45
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: sl_rdl_set3
+    name: Single-Leg Romanian Deadlift
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 3/3: 10 reps each side. Hinge at hips with control, keep back flat."
+    imageResId: null
+
+  - id: bulgarian_split_squat_set1
+    name: Bulgarian Split Squat
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 1/3: 10 reps each side. Rear foot elevated on chair or couch, lower until front thigh is parallel to floor."
+    imageResId: null
+
+  - id: rest_bsq_1
+    name: Rest
+    duration: 45
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: bulgarian_split_squat_set2
+    name: Bulgarian Split Squat
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 2/3: 10 reps each side. Keep front knee tracking over toes, drive through heel to stand."
+    imageResId: null
+
+  - id: rest_bsq_2
+    name: Rest
+    duration: 45
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: bulgarian_split_squat_set3
+    name: Bulgarian Split Squat
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 3/3: 10 reps each side. Keep front knee tracking over toes, drive through heel to stand."
+    imageResId: null
+
+  - id: eccentric_calf_raise_set1
+    name: Eccentric Single-Leg Calf Raise
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 1/3: 10 reps each side. Rise on both feet, shift weight to one foot, lower slowly over 3-4 seconds."
+    imageResId: null
+
+  - id: rest_ecr_1
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: eccentric_calf_raise_set2
+    name: Eccentric Single-Leg Calf Raise
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 2/3: 10 reps each side. Rise on both feet, shift weight to one, lower slowly."
+    imageResId: null
+
+  - id: rest_ecr_2
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: eccentric_calf_raise_set3
+    name: Eccentric Single-Leg Calf Raise
+    type: WORK
+    measurementType: REPS
+    repetitions: 10
+    instructions: "Set 3/3: 10 reps each side. Rise on both feet, shift weight to one, lower slowly."
+    imageResId: null
+
+  - id: band_good_morning_set1
+    name: Resistance Band Good Morning
+    type: WORK
+    measurementType: REPS
+    repetitions: 12
+    instructions: "Set 1/3: Stand on band, loop behind neck, hinge at hips keeping back flat, return to standing."
+    imageResId: null
+
+  - id: rest_bgm_1
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: band_good_morning_set2
+    name: Resistance Band Good Morning
+    type: WORK
+    measurementType: REPS
+    repetitions: 12
+    instructions: "Set 2/3: Hinge at hips, feel the stretch in hamstrings, drive hips forward to stand."
+    imageResId: null
+
+  - id: rest_bgm_2
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: band_good_morning_set3
+    name: Resistance Band Good Morning
+    type: WORK
+    measurementType: REPS
+    repetitions: 12
+    instructions: "Set 3/3: Hinge at hips, feel the stretch in hamstrings, drive hips forward to stand."
+    imageResId: null
+
+  - id: lateral_band_walk_set1
+    name: Lateral Band Walk
+    type: WORK
+    measurementType: REPS
+    repetitions: 12
+    instructions: "Set 1/2: 12 steps each direction. Band around ankles, maintain low squat position, step laterally."
+    imageResId: null
+
+  - id: rest_lbw_1
+    name: Rest
+    duration: 15
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: lateral_band_walk_set2
+    name: Lateral Band Walk
+    type: WORK
+    measurementType: REPS
+    repetitions: 12
+    instructions: "Set 2/2: 12 steps each direction. Band around ankles, maintain low squat position, step laterally."
+    imageResId: null
+
+  - id: sl_glute_bridge_set1
+    name: Single-Leg Glute Bridge
+    type: WORK
+    measurementType: REPS
+    repetitions: 12
+    instructions: "Set 1/3: 12 reps each side. Lie on back, extend one leg, drive hips up on planted foot, squeeze glute at top."
+    imageResId: null
+
+  - id: rest_sgb_1
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: sl_glute_bridge_set2
+    name: Single-Leg Glute Bridge
+    type: WORK
+    measurementType: REPS
+    repetitions: 12
+    instructions: "Set 2/3: 12 reps each side. Drive hips up, squeeze glute, lower with control."
+    imageResId: null
+
+  - id: rest_sgb_2
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
+  - id: sl_glute_bridge_set3
+    name: Single-Leg Glute Bridge
+    type: WORK
+    measurementType: REPS
+    repetitions: 12
+    instructions: "Set 3/3: 12 reps each side. Drive hips up, squeeze glute, lower with control."
+    imageResId: null
+
+  - id: rest_11
+    name: Rest
+    duration: 10
+    type: REST
+    instructions: Prepare for cooldown stretches
+    imageResId: null
+
+  - id: figure_four_l
+    name: Figure Four Stretch
+    duration: 30
+    type: WORK
+    instructions: Lie on back, cross left ankle over right knee, gently pull right thigh toward chest
+    imageResId: null
+
+  - id: switch_10
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch legs
+    imageResId: null
+
+  - id: figure_four_r
+    name: Figure Four Stretch
+    duration: 30
+    type: WORK
+    instructions: Lie on back, cross right ankle over left knee, gently pull left thigh toward chest
+    imageResId: null
+
+  - id: rest_12
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Take a short break
+    imageResId: null
+
+  - id: nerve_glide_cooldown_l
+    name: Sciatic Nerve Glide
+    duration: 30
+    type: WORK
+    instructions: Seated, slowly extend left knee while pulling toes toward you. Gentle, stay within comfort.
+    imageResId: null
+
+  - id: switch_11
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: nerve_glide_cooldown_r
+    name: Sciatic Nerve Glide
+    duration: 30
+    type: WORK
+    instructions: Seated, slowly extend right knee while pulling toes toward you. Gentle, stay within comfort.
+    imageResId: null
+
+  - id: rest_13
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Take a short break
+    imageResId: null
+
+  - id: quad_stretch_l
+    name: Quad Stretch
+    duration: 30
+    type: WORK
+    instructions: Stand on right leg, pull left foot toward glute, keep knees together
+    imageResId: null
+
+  - id: switch_12
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch legs
+    imageResId: null
+
+  - id: quad_stretch_r
+    name: Quad Stretch
+    duration: 30
+    type: WORK
+    instructions: Stand on left leg, pull right foot toward glute, keep knees together
+    imageResId: null
+
+  - id: rest_14
+    name: Rest
+    duration: 5
+    type: REST
+    instructions: Take a short break
+    imageResId: null
+
+  - id: calf_stretch_cooldown_l
+    name: Calf Stretch
+    duration: 30
+    type: WORK
+    instructions: Push against wall with left leg straight behind you, heel down. Hold and breathe.
+    imageResId: null
+
+  - id: switch_13
+    name: Switch Sides
+    duration: 5
+    type: TRANSITION
+    instructions: Switch to right side
+    imageResId: null
+
+  - id: calf_stretch_cooldown_r
+    name: Calf Stretch
+    duration: 30
+    type: WORK
+    instructions: Push against wall with right leg straight behind you, heel down. Hold and breathe.
+    imageResId: null
