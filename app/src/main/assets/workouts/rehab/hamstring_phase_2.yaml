@@ -276,12 +276,26 @@ exercises:
     instructions: "Set 1/3: Kneel with feet anchored, slowly lower chest toward floor using hamstrings to resist. Use hands to push back up. Eccentric only."
     imageResId: null
 
+  - id: rest_nc_1
+    name: Rest
+    duration: 60
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: nordic_curl_set2
     name: Nordic Hamstring Curl
     type: WORK
     measurementType: REPS
     repetitions: 6
     instructions: "Set 2/3: Slowly lower chest toward floor, control the descent. Use hands to push back up."
+    imageResId: null
+
+  - id: rest_nc_2
+    name: Rest
+    duration: 60
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: nordic_curl_set3
@@ -300,12 +314,26 @@ exercises:
     instructions: "Set 1/3: 10 reps each side. Stand on one leg, hinge at hips, extend free leg behind you. Use bodyweight or light dumbbell."
     imageResId: null
 
+  - id: rest_rdl_1
+    name: Rest
+    duration: 45
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: sl_rdl_set2
     name: Single-Leg Romanian Deadlift
     type: WORK
     measurementType: REPS
     repetitions: 10
     instructions: "Set 2/3: 10 reps each side. Hinge at hips with control, keep back flat."
+    imageResId: null
+
+  - id: rest_rdl_2
+    name: Rest
+    duration: 45
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: sl_rdl_set3
@@ -324,12 +352,26 @@ exercises:
     instructions: "Set 1/3: 10 reps each side. Rear foot elevated on chair or couch, lower until front thigh is parallel to floor."
     imageResId: null
 
+  - id: rest_bsq_1
+    name: Rest
+    duration: 45
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: bulgarian_split_squat_set2
     name: Bulgarian Split Squat
     type: WORK
     measurementType: REPS
     repetitions: 10
     instructions: "Set 2/3: 10 reps each side. Keep front knee tracking over toes, drive through heel to stand."
+    imageResId: null
+
+  - id: rest_bsq_2
+    name: Rest
+    duration: 45
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: bulgarian_split_squat_set3
@@ -348,12 +390,26 @@ exercises:
     instructions: "Set 1/3: 10 reps each side. Rise on both feet, shift weight to one foot, lower slowly over 3-4 seconds."
     imageResId: null
 
+  - id: rest_ecr_1
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: eccentric_calf_raise_set2
     name: Eccentric Single-Leg Calf Raise
     type: WORK
     measurementType: REPS
     repetitions: 10
     instructions: "Set 2/3: 10 reps each side. Rise on both feet, shift weight to one, lower slowly."
+    imageResId: null
+
+  - id: rest_ecr_2
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: eccentric_calf_raise_set3
@@ -372,12 +428,26 @@ exercises:
     instructions: "Set 1/3: Stand on band, loop behind neck, hinge at hips keeping back flat, return to standing."
     imageResId: null
 
+  - id: rest_bgm_1
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: band_good_morning_set2
     name: Resistance Band Good Morning
     type: WORK
     measurementType: REPS
     repetitions: 12
     instructions: "Set 2/3: Hinge at hips, feel the stretch in hamstrings, drive hips forward to stand."
+    imageResId: null
+
+  - id: rest_bgm_2
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: band_good_morning_set3
@@ -396,6 +466,13 @@ exercises:
     instructions: "Set 1/2: 12 steps each direction. Band around ankles, maintain low squat position, step laterally."
     imageResId: null
 
+  - id: rest_lbw_1
+    name: Rest
+    duration: 15
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: lateral_band_walk_set2
     name: Lateral Band Walk
     type: WORK
@@ -412,12 +489,26 @@ exercises:
     instructions: "Set 1/3: 12 reps each side. Lie on back, extend one leg, drive hips up on planted foot, squeeze glute at top."
     imageResId: null
 
+  - id: rest_sgb_1
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: sl_glute_bridge_set2
     name: Single-Leg Glute Bridge
     type: WORK
     measurementType: REPS
     repetitions: 12
     instructions: "Set 2/3: 12 reps each side. Drive hips up, squeeze glute, lower with control."
+    imageResId: null
+
+  - id: rest_sgb_2
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: sl_glute_bridge_set3

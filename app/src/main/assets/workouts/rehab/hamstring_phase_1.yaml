@@ -213,7 +213,7 @@ exercises:
     imageResId: null
 
   - id: calf_stretch_gastroc_l
-    name: Calf Stretch - Gastrocnemius
+    name: Calf Stretch
     duration: 30
     type: WORK
     instructions: Push against wall with left leg straight behind you, heel on ground, knee locked
@@ -227,7 +227,7 @@ exercises:
     imageResId: null
 
   - id: calf_stretch_gastroc_r
-    name: Calf Stretch - Gastrocnemius
+    name: Calf Stretch
     duration: 30
     type: WORK
     instructions: Push against wall with right leg straight behind you, heel on ground, knee locked
@@ -241,7 +241,7 @@ exercises:
     imageResId: null
 
   - id: calf_stretch_soleus_l
-    name: Calf Stretch - Soleus
+    name: Soleus Stretch
     duration: 30
     type: WORK
     instructions: Push against wall with left leg behind you, slightly bend the knee while keeping heel down
@@ -255,7 +255,7 @@ exercises:
     imageResId: null
 
   - id: calf_stretch_soleus_r
-    name: Calf Stretch - Soleus
+    name: Soleus Stretch
     duration: 30
     type: WORK
     instructions: Push against wall with right leg behind you, slightly bend the knee while keeping heel down
@@ -416,12 +416,26 @@ exercises:
     instructions: "Set 1/3: Rise onto balls of feet, pause at top, lower slowly"
     imageResId: null
 
+  - id: rest_cr_1
+    name: Rest
+    duration: 20
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: calf_raises_set2
     name: Standing Calf Raises
     type: WORK
     measurementType: REPS
     repetitions: 15
     instructions: "Set 2/3: Rise onto balls of feet, pause at top, lower slowly"
+    imageResId: null
+
+  - id: rest_cr_2
+    name: Rest
+    duration: 20
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: calf_raises_set3
@@ -440,12 +454,26 @@ exercises:
     instructions: "Set 1/3: 12 reps each side. Lie face down with band around ankle, curl heel toward glute, lower slowly."
     imageResId: null
 
+  - id: rest_bhc_1
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: band_hamstring_curl_set2
     name: Resistance Band Hamstring Curl
     type: WORK
     measurementType: REPS
     repetitions: 12
     instructions: "Set 2/3: 12 reps each side. Lie face down with band around ankle, curl heel toward glute, lower slowly."
+    imageResId: null
+
+  - id: rest_bhc_2
+    name: Rest
+    duration: 30
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: band_hamstring_curl_set3
@@ -464,6 +492,13 @@ exercises:
     instructions: "Set 1/2: 12 steps each direction. Band around ankles, maintain tension, step laterally with control."
     imageResId: null
 
+  - id: rest_bss_1
+    name: Rest
+    duration: 15
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: band_side_steps_set2
     name: Resistance Band Side Steps
     type: WORK
@@ -480,12 +515,26 @@ exercises:
     instructions: "Set 1/3: Feet hip-width apart, squat until thighs are parallel, drive through heels to stand."
     imageResId: null
 
+  - id: rest_bws_1
+    name: Rest
+    duration: 20
+    type: REST
+    instructions: Rest between sets
+    imageResId: null
+
   - id: bodyweight_squat_set2
     name: Bodyweight Squat
     type: WORK
     measurementType: REPS
     repetitions: 12
     instructions: "Set 2/3: Feet hip-width apart, squat until thighs are parallel, drive through heels to stand."
+    imageResId: null
+
+  - id: rest_bws_2
+    name: Rest
+    duration: 20
+    type: REST
+    instructions: Rest between sets
     imageResId: null
 
   - id: bodyweight_squat_set3
